@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Nvidia y spacex presentan el nuevo sistema Kyber Galaxy para centros de datos orbitales",
+    "url": "https://tecno.ar/2026-12-02-nvidia-y-spacex-presentan-el-nuevo-sistema-kyber-galaxy-para",
+    "tema": "spacex"
+  },
+  {
+    "titulo": "El ocaso de bird: la compañía de monopatines se retira de múltiples ciudades y traspasa permisos",
+    "url": "https://tecno.ar/2026-12-02-el-ocaso-de-bird-la-compania-de-monopatines-se-retira-de-mul",
+    "tema": "bird"
+  },
+  {
+    "titulo": "Por qué subió el precio de las celdas de lithium-ion battery este año</kbd>",
+    "url": "https://tecno.ar/2026-12-02-por-que-subio-el-precio-de-las-celdas-de-lithium-ion-battery",
+    "tema": "battery"
+  },
+  {
+    "titulo": "Anthropic lanza la aplicación oficial de Claude para Apple Watch",
+    "url": "https://tecno.ar/2026-12-02-anthropic-lanza-la-aplicacion-oficial-de-claude-para-apple-w",
+    "tema": "claude"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-02-",
+    "tema": "huang"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-02-",
+    "tema": "planet"
+  },
+  {
     "titulo": "Automattic Anuncia Nuevos Despidos en Medio de Profunda Reestructuración Interna",
     "url": "https://tecno.ar/2026-12-01-automattic-anuncia-nuevos-despidos-en-medio-de-profunda-rees",
     "tema": "automattic"
@@ -968,35 +998,5 @@
     "titulo": "SpaceX Asegura $40.000 Millones para Impulsar su Infraestructura de IA",
     "url": "https://tecno.ar/2026-10-26-spacex-asegura-40000-millones-para-impulsar-su-infraestructu",
     "tema": "spacex"
-  },
-  {
-    "titulo": "La estrategia de Anthropic para fidelizar clientes empresariales se revela en su S-1",
-    "url": "https://tecno.ar/2026-10-26-la-estrategia-de-anthropic-para-fidelizar-clientes-empresari",
-    "tema": "anthropic"
-  },
-  {
-    "titulo": "Bedrock Robotics: La Startup de Excavadoras Autónomas Consigue $600 Millones y Alcanza una Valoración de $4.1 Mil Millones",
-    "url": "https://tecno.ar/2026-10-26-bedrock-robotics-la-startup-de-excavadoras-autonomas-consigu",
-    "tema": "startup"
-  },
-  {
-    "titulo": "El TechCrunch Founder Summit 2026 Prioriza Roundtables para Abordar Desafíos Clave de Startups",
-    "url": "https://tecno.ar/2026-10-23-el-techcrunch-founder-summit-2026-prioriza-roundtables-para-",
-    "tema": "roundtables"
-  },
-  {
-    "titulo": "Ben Lamm y Palmer Luckey Lanzan Warhound: Perros de Guerra Genéticamente Modificados con $200 Millones",
-    "url": "https://tecno.ar/2026-10-23-ben-lamm-y-palmer-luckey-lanzan-warhound-perros-de-guerra-ge",
-    "tema": "warhound"
-  },
-  {
-    "titulo": "Meta Aprueba Clases de Acciones Sin Voto: Estrategia Financiera y Reacción a Impuesto",
-    "url": "https://tecno.ar/2026-10-23-meta-aprueba-clases-de-acciones-sin-voto-estrategia-financie",
-    "tema": "meta"
-  },
-  {
-    "titulo": "La Sorprendente Capacidad de los Agentes de IA para Aprender Jugando",
-    "url": "https://tecno.ar/2026-10-23-la-sorprendente-capacidad-de-los-agentes-de-ia-para-aprender",
-    "tema": "agents"
   }
 ]

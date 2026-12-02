@@ -1,53 +1,5 @@
 [
   {
-    "titulo": "Figma employee sues, alleging company forced her to confront harassers",
-    "fecha": "2026-11-24T06:48:28.851029"
-  },
-  {
-    "titulo": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "fecha": "2026-11-24T06:50:36.012362"
-  },
-  {
-    "titulo": "Even the best AI agents struggle with everyday life",
-    "fecha": "2026-11-24T21:42:18.105083"
-  },
-  {
-    "titulo": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "fecha": "2026-11-24T21:43:39.423538"
-  },
-  {
-    "titulo": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "fecha": "2026-11-24T21:45:29.035536"
-  },
-  {
-    "titulo": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
-    "fecha": "2026-11-24T21:46:19.569965"
-  },
-  {
-    "titulo": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "fecha": "2026-11-24T21:48:23.874454"
-  },
-  {
-    "titulo": "UK warns AI-driven cyberattacks are exposing years of weak security",
-    "fecha": "2026-11-24T21:50:05.975999"
-  },
-  {
-    "titulo": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "fecha": "2026-11-25T05:09:38.066583"
-  },
-  {
-    "titulo": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
-    "fecha": "2026-11-25T05:10:39.640669"
-  },
-  {
-    "titulo": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "fecha": "2026-11-25T05:12:36.024506"
-  },
-  {
-    "titulo": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "fecha": "2026-11-25T05:14:24.512095"
-  },
-  {
     "titulo": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
     "fecha": "2026-11-25T20:48:25.896217"
   },
@@ -166,5 +118,29 @@
   {
     "titulo": "Automattic’s troubles continue with more layoffs, sources say",
     "fecha": "2026-12-01T00:41:02.090956"
+  },
+  {
+    "titulo": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+    "fecha": "2026-12-02T09:39:07.506907"
+  },
+  {
+    "titulo": "The unfolding Jensen Huang scandal: a timeline",
+    "fecha": "2026-12-02T09:39:29.599129"
+  },
+  {
+    "titulo": "You can now use Claude by talking to your Apple Watch",
+    "fecha": "2026-12-02T09:39:51.598110"
+  },
+  {
+    "titulo": "Tariffs and taxes push battery prices up, but maybe not for long",
+    "fecha": "2026-12-02T09:40:13.046030"
+  },
+  {
+    "titulo": "Bolt moves in as Bird pulls scooters from dozens of cities",
+    "fecha": "2026-12-02T09:40:33.820950"
+  },
+  {
+    "titulo": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "fecha": "2026-12-02T09:40:57.569387"
   }
 ]
