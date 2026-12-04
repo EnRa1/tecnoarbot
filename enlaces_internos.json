@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Donald Trump respalda una investigación del Congreso contra Jensen huang por el escándalo de Nvidia",
+    "url": "https://tecno.ar/2026-12-04-donald-trump-respalda-una-investigacion-del-congreso-contra-",
+    "tema": "huang"
+  },
+  {
+    "titulo": "Baseten alcanza una nueva valuation multimillonaria impulsada por el auge de la infraestructura de IA",
+    "url": "https://tecno.ar/2026-12-04-baseten-alcanza-una-nueva-valuation-multimillonaria-impulsad",
+    "tema": "valuation"
+  },
+  {
+    "titulo": "Senadora acusa a jensen de mentir al Congreso sobre chips",
+    "url": "https://tecno.ar/2026-12-04-senadora-acusa-a-jensen-de-mentir-al-congreso-sobre-chips",
+    "tema": "jensen"
+  },
+  {
+    "titulo": "Jensen huang enfrenta duras críticas en el Senado por la seguridad nacional y la crisis de Nvidia",
+    "url": "https://tecno.ar/2026-12-04-jensen-huang-enfrenta-duras-criticas-en-el-senado-por-la-seg",
+    "tema": "huang"
+  },
+  {
+    "titulo": "T. Rowe Price recauda 880 millones de dólares con el fondo de inversión rowe",
+    "url": "https://tecno.ar/2026-12-04-t-rowe-price-recauda-880-millones-de-dolares-con-el-fondo-de",
+    "tema": "rowe"
+  },
+  {
+    "titulo": "Vilnius inaugura un nuevo campus tecnológico en una former fábrica de textiles",
+    "url": "https://tecno.ar/2026-12-04-vilnius-inaugura-un-nuevo-campus-tecnologico-en-una-former-f",
+    "tema": "former"
+  },
+  {
     "titulo": "Una startup de automatización compra un estudio de inmigración y redefine el sector legal",
     "url": "https://tecno.ar/2026-12-03-una-startup-de-automatizacion-compra-un-estudio-de-inmigraci",
     "tema": "legal"
@@ -968,35 +998,5 @@
     "titulo": "Disruptive Lanza un Gigantesco Fund de $10 Mil Millones para Impulsar la Innovación Tecnológica",
     "url": "https://tecno.ar/2026-10-27-disruptive-lanza-un-gigantesco-fund-de-10-mil-millones-para-",
     "tema": "fund"
-  },
-  {
-    "titulo": "Re:Build Recauda $2.1 Mil Millones Para Impulsar la Fabricación y **Build** Liderazgo Industrial en EE. UU.",
-    "url": "https://tecno.ar/2026-10-27-rebuild-recauda-21-mil-millones-para-impulsar-la-fabricacion",
-    "tema": "build"
-  },
-  {
-    "titulo": "Apple Lanza iOS 27.2 con Siri AI Avanzada, Multiview y Mejoras de Seguridad",
-    "url": "https://tecno.ar/2026-10-27-apple-lanza-ios-272-con-siri-ai-avanzada-multiview-y-mejoras",
-    "tema": "apple"
-  },
-  {
-    "titulo": "Apple Lanza Nuevos MacBook Pro y iMac con el Potente Chip M6",
-    "url": "https://tecno.ar/2026-10-27-apple-lanza-nuevos-macbook-pro-y-imac-con-el-potente-chip-m6",
-    "tema": "apple"
-  },
-  {
-    "titulo": "Alerta Crítica: **Hackers** Explotan Vulnerabilidades Clave en PHP",
-    "url": "https://tecno.ar/2026-10-27-alerta-critica-hackers-explotan-vulnerabilidades-clave-en-ph",
-    "tema": "hackers"
-  },
-  {
-    "titulo": "Ford Anuncia Cargadores Bidireccionales Económicos y el Fathom, su EV que Alimenta el Hogar",
-    "url": "https://tecno.ar/2026-10-27-ford-anuncia-cargadores-bidireccionales-economicos-y-el-fath",
-    "tema": "ford"
-  },
-  {
-    "titulo": "Google DeepMind Lanza Genie 4: Un Nuevo Model de Mundo Interactivos y Fotorrealistas",
-    "url": "https://tecno.ar/2026-10-27-google-deepmind-lanza-genie-4-un-nuevo-model-de-mundo-intera",
-    "tema": "model"
   }
 ]
