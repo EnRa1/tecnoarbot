@@ -1,5 +1,30 @@
 [
   {
+    "titulo": "Investigación revela que varios bancos comparten datos personales con gigantes tecnológicos",
+    "url": "https://tecno.ar/2026-12-04-investigacion-revela-que-varios-bancos-comparten-datos-perso",
+    "tema": "banks"
+  },
+  {
+    "titulo": "El mayor desafío para los agentes autónomos de inteligencia artificial: la mayor barrera económica y técnica",
+    "url": "https://tecno.ar/2026-12-04-el-mayor-desafio-para-los-agentes-autonomos-de-inteligencia-",
+    "tema": "biggest"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-04-",
+    "tema": "permitting"
+  },
+  {
+    "titulo": "Amazon reorganiza divisiones globales y descarta el cierre total de su plataforma de lectura",
+    "url": "https://tecno.ar/2026-12-04-amazon-reorganiza-divisiones-globales-y-descarta-el-cierre-t",
+    "tema": "amazon"
+  },
+  {
+    "titulo": "Jensen Huang fracasa en su intento de contener el mess regulatorio en Nvidia",
+    "url": "https://tecno.ar/2026-12-04-jensen-huang-fracasa-en-su-intento-de-contener-el-mess-regul",
+    "tema": "mess"
+  },
+  {
     "titulo": "Donald Trump respalda una investigación del Congreso contra Jensen huang por el escándalo de Nvidia",
     "url": "https://tecno.ar/2026-12-04-donald-trump-respalda-una-investigacion-del-congreso-contra-",
     "tema": "huang"
@@ -973,30 +998,5 @@
     "titulo": "Chrome Revoluciona su Autorrelleno con Inteligencia Artificial Integrada en Gmail",
     "url": "https://tecno.ar/2026-10-28-chrome-revoluciona-su-autorrelleno-con-inteligencia-artifici",
     "tema": "chrome"
-  },
-  {
-    "titulo": "Google Potencia la Integración de **Apps** en Gemini y Search con Nueva Plataforma",
-    "url": "https://tecno.ar/2026-10-28-google-potencia-la-integracion-de-apps-en-gemini-y-search-co",
-    "tema": "apps"
-  },
-  {
-    "titulo": "Xreal Lanza sus Nuevas Gafas Inteligentes Aura Impulsadas por **Android** XR",
-    "url": "https://tecno.ar/2026-10-28-xreal-lanza-sus-nuevas-gafas-inteligentes-aura-impulsadas-po",
-    "tema": "android"
-  },
-  {
-    "titulo": "Apple Desafía lo Convencional con su Nueva MacBook Pro de Pantalla Táctil",
-    "url": "https://tecno.ar/2026-10-28-apple-desafia-lo-convencional-con-su-nueva-macbook-pro-de-pa",
-    "tema": "macbook"
-  },
-  {
-    "titulo": "Amazon Emergirá como el Mayor Beneficiario Financiero de la OPI de Anthropic",
-    "url": "https://tecno.ar/2026-10-28-amazon-emergira-como-el-mayor-beneficiario-financiero-de-la-",
-    "tema": "anthropic"
-  },
-  {
-    "titulo": "Disruptive Lanza un Gigantesco Fund de $10 Mil Millones para Impulsar la Innovación Tecnológica",
-    "url": "https://tecno.ar/2026-10-27-disruptive-lanza-un-gigantesco-fund-de-10-mil-millones-para-",
-    "tema": "fund"
   }
 ]
