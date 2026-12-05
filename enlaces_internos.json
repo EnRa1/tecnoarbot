@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-05-",
+    "tema": "india"
+  },
+  {
+    "titulo": "Evaluadores independientes acusan a openai de restringir el acceso a sus modelos</center>",
+    "url": "https://tecno.ar/2026-12-05-evaluadores-independientes-acusan-a-openai-de-restringir-el-",
+    "tema": "openai"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-05-",
+    "tema": "chips"
+  },
+  {
+    "titulo": "El clásico mensajero viral regresa con su formato original: el fenómeno de volver atrás",
+    "url": "https://tecno.ar/2026-12-05-el-clasico-mensajero-viral-regresa-con-su-formato-original-e",
+    "tema": "back"
+  },
+  {
+    "titulo": "Los ingresos de openai se estabilizan en 50 mil millones de dólares a finales de noviembre",
+    "url": "https://tecno.ar/2026-12-05-los-ingresos-de-openai-se-estabilizan-en-50-mil-millones-de-",
+    "tema": "openai"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-05-",
+    "tema": "nvidia"
+  },
+  {
     "titulo": "Investigación revela que varios bancos comparten datos personales con gigantes tecnológicos",
     "url": "https://tecno.ar/2026-12-04-investigacion-revela-que-varios-bancos-comparten-datos-perso",
     "tema": "banks"
@@ -968,35 +998,5 @@
     "titulo": "Ex-ejecutivos de Palantir lanzan Dream con 17 millones de dólares para revolucionar la construcción con IA",
     "url": "https://tecno.ar/2026-10-29-ex-ejecutivos-de-palantir-lanzan-dream-con-17-millones-de-do",
     "tema": "palantir"
-  },
-  {
-    "titulo": "Revelan Investigación de EE. UU. sobre Presunto Complot de Espionaje Chino Vinculado a Ejecutiva y Nvidia",
-    "url": "https://tecno.ar/2026-10-29-revelan-investigacion-de-ee-uu-sobre-presunto-complot-de-esp",
-    "tema": "nvidia"
-  },
-  {
-    "titulo": "Google Globaliza los Anuncios de IA en su Plataforma de Search Ante la Ralentización del Crecimiento Central",
-    "url": "https://tecno.ar/2026-10-29-google-globaliza-los-anuncios-de-ia-en-su-plataforma-de-sear",
-    "tema": "search"
-  },
-  {
-    "titulo": "Apple redefine el lujo tecnológico con su nueva MacBook Pro de pantalla táctil",
-    "url": "https://tecno.ar/2026-10-29-apple-redefine-el-lujo-tecnologico-con-su-nueva-macbook-pro-",
-    "tema": "apple"
-  },
-  {
-    "titulo": "Los **execs** de la IA: ¿desconectados de la realidad para el público general?",
-    "url": "https://tecno.ar/2026-10-28-los-execs-de-la-ia-desconectados-de-la-realidad-para-el-publ",
-    "tema": "execs"
-  },
-  {
-    "titulo": "Reddit se suma a la tendencia: lanza un nuevo **feed** \"Para Ti\" impulsado por algoritmos",
-    "url": "https://tecno.ar/2026-10-28-reddit-se-suma-a-la-tendencia-lanza-un-nuevo-feed-para-ti-im",
-    "tema": "feed"
-  },
-  {
-    "titulo": "Chrome Revoluciona su Autorrelleno con Inteligencia Artificial Integrada en Gmail",
-    "url": "https://tecno.ar/2026-10-28-chrome-revoluciona-su-autorrelleno-con-inteligencia-artifici",
-    "tema": "chrome"
   }
 ]
