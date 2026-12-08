@@ -1,0 +1,20 @@
+---
+titulo: "El CEO de allstate admite que el masivo apagón tecnológico fue una medida deliberada"
+fecha: 2026-12-08
+keyword: allstate
+---
+
+# El CEO de allstate admite que el masivo apagón tecnológico fue una medida deliberada
+
+*Durante un evento interno, el director ejecutivo de allstate confirmó que la interrupción del servicio que afectó a la compañía fue intencional, aunque no especificó el motivo exacto.*
+
+La reciente interrupción tecnológica que paralizó las operaciones de la gigante aseguradora por más de una semana no respondió a un fallo informático fortuito ni a un error humano. De acuerdo con las declaraciones del director ejecutivo de la empresa, Tom Wilson, la medida consistió en un apagón deliberado y ejecutado con rapidez como parte de los protocolos de resiliencia operativa de la organización. Según la información difundida por el medio TechCrunch, el directivo se pronunció de esta manera durante un evento interno dirigido a agentes de seguros y transmitido en video, donde detalló que los equipos directivos conocían perfectamente las acciones implementadas para proteger los activos corporativos y la información de los usuarios ante amenazas emergentes vinculadas con la inteligencia artificial.
+
+A pesar de las explicaciones sobre la intencionalidad del corte, el máximo responsable de la corporación evitó aclarar qué factores exactos motivaron la decisión de suspender las plataformas, señalando que difundir detalles específicos podría comprometer los mecanismos de seguridad vigentes. La interrupción, que comenzó a finales de noviembre poco antes de la festividad de Acción de Gracias en Estados Unidos, generó una fuerte incertidumbre y malestar entre los representantes de agencias independientes. Estos intermediarios manifestaron públicamente su frustración debido a la escasa comunicación interna y a las severas dificultades operativas sufridas, que les impidieron cotizar pólizas, procesar documentos, emitir contratos y atender adecuadamente a los asegurados durante varios días.
+
+La cúpula directiva reconoció las complicaciones logísticas y el impacto financiero que la situación provocó en las distintas oficinas comerciales. Como respuesta, la compañía implementó un esquema de asistencia económica compensatoria basada en el volumen de pólizas gestionadas por cada oficina, con un pago promedio estimado en unos dos mil dólares por agente. Sin embargo, los representantes del sector señalaron que dicha compensación resulta insuficiente para paliar las pérdidas económicas definitivas, ya que varios clientes optaron por migrar de manera permanente hacia otras entidades competidoras como consecuencia de las fallas en el servicio.
+
+Hacia finales del mes de noviembre, la mayor parte de los sistemas centrales de procesamiento de siniestros lograron restablecerse de forma prioritaria, aunque diversas fuentes señalaron que algunas plataformas de gestión específica continuaron registrando problemas operativos de manera intermitente. Mientras las empresas del sector evalúan constantemente los riesgos de seguridad y la integración de herramientas automatizadas, investigaciones recientes han puesto de relieve los desafíos regulatorios y de privacidad, como ocurre cuando la [investigación revela que varios bancos comparten datos personales con gigantes tecnológicos](https://tecno.ar/2026-12-04-investigacion-revela-que-varios-bancos-comparten-datos-perso) en el ecosistema digital actual. Por su parte, la organización [[allstate](https://tecno.ar/2026-12-08-doordash-se-asocia-con-la-startup-instinct-para-incorporar-a)](https://techcrunch.com/2026/12/07/[allstate](https://tecno.ar/2026-12-05-)-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) continúa trabajando en la normalización total de sus canales de atención para mitigar los daños ocasionados por este inusual cese de actividades.
+
+## Fuentes
+TechCrunch - https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
