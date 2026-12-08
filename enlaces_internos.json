@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Quiver debuts a new newsreader that organizes feeds using local AI",
+    "url": "https://tecno.ar/2026-12-08-quiver-debuts-a-new-newsreader-that-organizes-feeds-using-lo",
+    "tema": "that"
+  },
+  {
+    "titulo": "Anthropic prohíbe el uso de Claude para investigar vulnerabilidades en sistemas de cifrado",
+    "url": "https://tecno.ar/2026-12-08-anthropic-prohibe-el-uso-de-claude-para-investigar-vulnerabi",
+    "tema": "anthropic"
+  },
+  {
+    "titulo": "El paralelismo financiero que despierta fantasmas de Enron en el mercado tecnológico",
+    "url": "https://tecno.ar/2026-12-08-el-paralelismo-financiero-que-despierta-fantasmas-de-enron-e",
+    "tema": "enron"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-08-",
+    "tema": "concept"
+  },
+  {
+    "titulo": "Silicon Valley enfrenta nuevos fears sobre la seguridad del cifrado en internet",
+    "url": "https://tecno.ar/2026-12-08-silicon-valley-enfrenta-nuevos-fears-sobre-la-seguridad-del-",
+    "tema": "fears"
+  },
+  {
+    "titulo": "Fin de una era: la plataforma vevo cerrará sus puertas definitivamente en 2027",
+    "url": "https://tecno.ar/2026-12-08-fin-de-una-era-la-plataforma-vevo-cerrara-sus-puertas-defini",
+    "tema": "vevo"
+  },
+  {
     "titulo": "Wing y DoorDash amplían su red de entrega con drone en Estados Unidos",
     "url": "https://tecno.ar/2026-12-08-wing-y-doordash-amplian-su-red-de-entrega-con-drone-en-estad",
     "tema": "drone"
@@ -968,35 +998,5 @@
     "titulo": "Runware Impulsa la Producción Masiva de Centros de Datos Modulares para la Era de la IA",
     "url": "https://tecno.ar/2026-10-30-runware-impulsa-la-produccion-masiva-de-centros-de-datos-mod",
     "tema": "data"
-  },
-  {
-    "titulo": "DoorDash: Los **Agents** de IA Aún No Conquistan el Delivery, pero el Futuro es Dinámico",
-    "url": "https://tecno.ar/2026-10-30-doordash-los-agents-de-ia-aun-no-conquistan-el-delivery-pero",
-    "tema": "agents"
-  },
-  {
-    "titulo": "Hackers Norcoreanos Orquestan el Mayor Robo de Criptomonedas de la Historia en Binance",
-    "url": "https://tecno.ar/2026-10-30-hackers-norcoreanos-orquestan-el-mayor-robo-de-criptomonedas",
-    "tema": "hackers"
-  },
-  {
-    "titulo": "El Caso Theranos Resuena con Fuerza: Una Advertencia Crucial para Inversores en la Era de la IA",
-    "url": "https://tecno.ar/2026-10-30-el-caso-theranos-resuena-con-fuerza-una-advertencia-crucial-",
-    "tema": "theranos"
-  },
-  {
-    "titulo": "Google Lanza con Éxito su Primer Centro de Datos Satelital en el Espacio",
-    "url": "https://tecno.ar/2026-10-30-google-lanza-con-exito-su-primer-centro-de-datos-satelital-e",
-    "tema": "google"
-  },
-  {
-    "titulo": "AWS Apunta a un **Business** de un Billón de Dólares Impulsado por la Inversión en IA",
-    "url": "https://tecno.ar/2026-10-30-aws-apunta-a-un-business-de-un-billon-de-dolares-impulsado-p",
-    "tema": "business"
-  },
-  {
-    "titulo": "Andy Jassy Anuncia que Prime Video Alcanzará Decenas de Miles de Millones en Ingresos",
-    "url": "https://tecno.ar/2026-10-30-andy-jassy-anuncia-que-prime-video-alcanzara-decenas-de-mile",
-    "tema": "jassy"
   }
 ]
