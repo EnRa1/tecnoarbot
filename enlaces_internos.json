@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Jensen huang anuncia un modelo de cumplimiento extremo en Nvidia para frenar el desvío de chips",
+    "url": "https://tecno.ar/2026-12-11-jensen-huang-anuncia-un-modelo-de-cumplimiento-extremo-en-nv",
+    "tema": "huang"
+  },
+  {
+    "titulo": "La aplicación de finanzas personales rocket deberá pagar 27,5 millones de dólares por prácticas engañosas",
+    "url": "https://tecno.ar/2026-12-11-la-aplicacion-de-finanzas-personales-rocket-debera-pagar-275",
+    "tema": "rocket"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-11-",
+    "tema": "runlayer"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-11-",
+    "tema": "strictlyvc"
+  },
+  {
+    "titulo": "Cómo una campaña de desinformación en redes hizo que Cloudflare cayera en esto sin proponérselo",
+    "url": "https://tecno.ar/2026-12-11-como-una-campana-de-desinformacion-en-redes-hizo-que-cloudfl",
+    "tema": "this"
+  },
+  {
+    "titulo": "Las acciones de Nvidia pierden todo el impulso tras el regreso de huang como director ejecutivo",
+    "url": "https://tecno.ar/2026-12-11-las-acciones-de-nvidia-pierden-todo-el-impulso-tras-el-regre",
+    "tema": "huang"
+  },
+  {
     "titulo": "World Mechanics launches with $30 million to explore technologies that peer inside physical AI",
     "url": "https://tecno.ar/2026-12-10-world-mechanics-launches-with-30-million-to-explore-technolo",
     "tema": "that"
@@ -968,35 +998,5 @@
     "titulo": "Apple Introduce Siri Recaps y Funciones de Audio Inteligente en WatchOS",
     "url": "https://tecno.ar/2026-11-04-apple-introduce-siri-recaps-y-funciones-de-audio-inteligente",
     "tema": "apple"
-  },
-  {
-    "titulo": "\"You Can See Everything\": El Aclamado Film de A24 Se Estrena Primero en el Espacio",
-    "url": "https://tecno.ar/2026-11-04-you-can-see-everything-el-aclamado-film-de-a24-se-estrena-pr",
-    "tema": "everything"
-  },
-  {
-    "titulo": "Waymo Pone Fin a su Asociación con Uber en 2028 para Priorizar su Propia App",
-    "url": "https://tecno.ar/2026-11-04-waymo-pone-fin-a-su-asociacion-con-uber-en-2028-para-prioriz",
-    "tema": "waymo"
-  },
-  {
-    "titulo": "Anthropic Desvela FlashProve: Un Novedoso System para Autenticar Modelos de IA",
-    "url": "https://tecno.ar/2026-11-04-anthropic-desvela-flashprove-un-novedoso-system-para-autenti",
-    "tema": "system"
-  },
-  {
-    "titulo": "Google Reconfigura el Acceso a la IA en Escuelas K-12 y Vincula a Search",
-    "url": "https://tecno.ar/2026-11-03-google-reconfigura-el-acceso-a-la-ia-en-escuelas-k-12-y-vinc",
-    "tema": "google"
-  },
-  {
-    "titulo": "Rivian Spinout Also Abandona un Proyecto Piloto de E-bikes en Kenia",
-    "url": "https://tecno.ar/2026-11-03-rivian-spinout-also-abandona-un-proyecto-piloto-de-e-bikes-e",
-    "tema": "project"
-  },
-  {
-    "titulo": "Anthropic Enfrenta Presiones por Costos de Cómputo A Medida que se Acera su OPI",
-    "url": "https://tecno.ar/2026-11-03-anthropic-enfrenta-presiones-por-costos-de-computo-a-medida-",
-    "tema": "anthropic"
   }
 ]
