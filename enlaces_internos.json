@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Discusiones sobre nacionalizar la IA generan debate por los requisitos de security en Estados Unidos</periodo>",
+    "url": "https://tecno.ar/2026-12-12-discusiones-sobre-nacionalizar-la-ia-generan-debate-por-los-",
+    "tema": "security"
+  },
+  {
+    "titulo": "Karman Industries recauda 320 millones de dólares para expandir su tecnología de gestión de heat en centros de datos",
+    "url": "https://tecno.ar/2026-12-12-karman-industries-recauda-320-millones-de-dolares-para-expan",
+    "tema": "heat"
+  },
+  {
+    "titulo": "Threads suma una función de publicaciones privadas para un círculo íntimo de friends",
+    "url": "https://tecno.ar/2026-12-12-threads-suma-una-funcion-de-publicaciones-privadas-para-un-c",
+    "tema": "friends"
+  },
+  {
+    "titulo": "Cofundador de Anthropic dona acciones por 2.400 millones de dólares para cuentas de ahorro infantiles",
+    "url": "https://tecno.ar/2026-12-12-cofundador-de-anthropic-dona-acciones-por-2400-millones-de-d",
+    "tema": "anthropic"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-12-",
+    "tema": "wall"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-12-",
+    "tema": "zoox"
+  },
+  {
     "titulo": "Jensen huang anuncia un modelo de cumplimiento extremo en Nvidia para frenar el desvío de chips",
     "url": "https://tecno.ar/2026-12-11-jensen-huang-anuncia-un-modelo-de-cumplimiento-extremo-en-nv",
     "tema": "huang"
@@ -968,35 +998,5 @@
     "titulo": "El Gobierno de EE. UU. Advierte Sobre Ciberamenaza Constante a Unidades de Refrigeración Críticas",
     "url": "https://tecno.ar/2026-11-05-el-gobierno-de-ee-uu-advierte-sobre-ciberamenaza-constante-a",
     "tema": "government"
-  },
-  {
-    "titulo": "IA de OpenAI Detecta Vulnerabilidad Crítica en Ubuntu: ¿Es eso lo Suficiente para Contener el Riesgo que Conlleva?",
-    "url": "https://tecno.ar/2026-11-05-ia-de-openai-detecta-vulnerabilidad-critica-en-ubuntu-es-eso",
-    "tema": "that"
-  },
-  {
-    "titulo": "La Batalla por los Data Centers en EE. UU. se Intensifica Tras las Elecciones de Medio Término",
-    "url": "https://tecno.ar/2026-11-05-la-batalla-por-los-data-centers-en-ee-uu-se-intensifica-tras",
-    "tema": "data"
-  },
-  {
-    "titulo": "Apple Recorta Significativamente el Presupuesto Interno para el Uso de IA",
-    "url": "https://tecno.ar/2026-11-05-apple-recorta-significativamente-el-presupuesto-interno-para",
-    "tema": "apple"
-  },
-  {
-    "titulo": "Titan OS Recauda $46 Millones para Acelerar su Expansión Global en Sistemas Operativos para Smart TV",
-    "url": "https://tecno.ar/2026-11-04-titan-os-recauda-46-millones-para-acelerar-su-expansion-glob",
-    "tema": "million"
-  },
-  {
-    "titulo": "Google Recibe Fuerte Reacción por Plan **que** Vincula Acceso a Search con Herramientas de IA en Escuelas",
-    "url": "https://tecno.ar/2026-11-04-google-recibe-fuerte-reaccion-por-plan-que-vincula-acceso-a-",
-    "tema": "that"
-  },
-  {
-    "titulo": "Apple Introduce Siri Recaps y Funciones de Audio Inteligente en WatchOS",
-    "url": "https://tecno.ar/2026-11-04-apple-introduce-siri-recaps-y-funciones-de-audio-inteligente",
-    "tema": "apple"
   }
 ]

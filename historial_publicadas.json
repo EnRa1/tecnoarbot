@@ -1,73 +1,5 @@
 [
   {
-    "titulo": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "fecha": "2026-12-04T09:03:41.266405"
-  },
-  {
-    "titulo": "T. Rowe Price raises $880M for late-stage startups",
-    "fecha": "2026-12-04T09:04:08.628306"
-  },
-  {
-    "titulo": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "fecha": "2026-12-04T09:04:35.173297"
-  },
-  {
-    "titulo": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "fecha": "2026-12-04T09:05:03.647489"
-  },
-  {
-    "titulo": "Inference startup Baseten raises $3B at $30B valuation",
-    "fecha": "2026-12-04T09:05:35.181761"
-  },
-  {
-    "titulo": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-    "fecha": "2026-12-04T09:06:05.186912"
-  },
-  {
-    "titulo": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "fecha": "2026-12-04T20:00:32.892568"
-  },
-  {
-    "titulo": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-    "fecha": "2026-12-04T20:00:58.930982"
-  },
-  {
-    "titulo": "Data centers and startups face big changes with new permitting bill",
-    "fecha": "2026-12-04T20:01:26.283762"
-  },
-  {
-    "titulo": "The biggest obstacle to runaway AI is paying for compute",
-    "fecha": "2026-12-04T20:01:47.900228"
-  },
-  {
-    "titulo": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-    "fecha": "2026-12-04T20:03:06.343716"
-  },
-  {
-    "titulo": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "fecha": "2026-12-05T03:56:50.211984"
-  },
-  {
-    "titulo": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "fecha": "2026-12-05T03:57:27.748284"
-  },
-  {
-    "titulo": "Yo is back to remind us of a time when the internet was fun",
-    "fecha": "2026-12-05T03:58:13.247137"
-  },
-  {
-    "titulo": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "fecha": "2026-12-05T03:58:47.423355"
-  },
-  {
-    "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "fecha": "2026-12-05T03:59:16.252474"
-  },
-  {
-    "titulo": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "fecha": "2026-12-05T03:59:49.805731"
-  },
-  {
     "titulo": "Instinct and DoorDash team up for agent-led deliveries",
     "fecha": "2026-12-08T00:55:25.021118"
   },
@@ -186,5 +118,29 @@
   {
     "titulo": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
     "fecha": "2026-12-11T04:57:48.624624"
+  },
+  {
+    "titulo": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "fecha": "2026-12-12T04:41:19.675709"
+  },
+  {
+    "titulo": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "fecha": "2026-12-12T04:41:43.173145"
+  },
+  {
+    "titulo": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "fecha": "2026-12-12T04:42:06.341257"
+  },
+  {
+    "titulo": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "fecha": "2026-12-12T04:42:26.823393"
+  },
+  {
+    "titulo": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "fecha": "2026-12-12T04:42:49.456849"
+  },
+  {
+    "titulo": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "fecha": "2026-12-12T04:43:12.306214"
   }
 ]
