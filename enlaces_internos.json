@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-15-",
+    "tema": "siri"
+  },
+  {
+    "titulo": "OpenAI lanza Skydive, una herramienta de control por voz ultrarrápida para computadoras",
+    "url": "https://tecno.ar/2026-12-15-openai-lanza-skydive-una-herramienta-de-control-por-voz-ultr",
+    "tema": "openai"
+  },
+  {
+    "titulo": "Perplexity alcanza una valoración de 35.000 millones de dólares tras una nueva ronda de inversión",
+    "url": "https://tecno.ar/2026-12-15-perplexity-alcanza-una-valoracion-de-35000-millones-de-dolar",
+    "tema": "perplexity"
+  },
+  {
+    "titulo": "Kodiak inicia operaciones comerciales de camiones autónomos en rutas de Texas",
+    "url": "https://tecno.ar/2026-12-15-kodiak-inicia-operaciones-comerciales-de-camiones-autonomos-",
+    "tema": "kodiak"
+  },
+  {
+    "titulo": "Resultados financieros de oracle superan las expectativas en medio de la expansión de infraestructura de inteligencia artificial",
+    "url": "https://tecno.ar/2026-12-15-resultados-financieros-de-oracle-superan-las-expectativas-en",
+    "tema": "oracle"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-15-",
+    "tema": "oracle"
+  },
+  {
     "titulo": "Discusiones sobre nacionalizar la IA generan debate por los requisitos de security en Estados Unidos</periodo>",
     "url": "https://tecno.ar/2026-12-12-discusiones-sobre-nacionalizar-la-ia-generan-debate-por-los-",
     "tema": "security"
@@ -968,35 +998,5 @@
     "titulo": "Gigantes Tecnológicos Demandan a **California** por Ley de Redes Sociales para Menores",
     "url": "https://tecno.ar/2026-11-06-gigantes-tecnologicos-demandan-a-california-por-ley-de-redes",
     "tema": "california"
-  },
-  {
-    "titulo": "The New York Times Negocia la Adquisición de Letterboxd por $330 Millones",
-    "url": "https://tecno.ar/2026-11-06-the-new-york-times-negocia-la-adquisicion-de-letterboxd-por-",
-    "tema": "letterboxd"
-  },
-  {
-    "titulo": "Harbinger Recauda $240 Millones en Serie D y Expande su Alcance a la Defensa",
-    "url": "https://tecno.ar/2026-11-05-harbinger-recauda-240-millones-en-serie-d-y-expande-su-alcan",
-    "tema": "harbinger"
-  },
-  {
-    "titulo": "Anthropic Potencia a Claude con \"Personal Finance\": El AI que Analiza tus Gastos",
-    "url": "https://tecno.ar/2026-11-05-anthropic-potencia-a-claude-con-personal-finance-el-ai-que-a",
-    "tema": "claude"
-  },
-  {
-    "titulo": "Stephen Ward, Ex-Agente del Servicio Secreto, Lanza Segundo Fondo de $250M en Cybersecurity",
-    "url": "https://tecno.ar/2026-11-05-stephen-ward-ex-agente-del-servicio-secreto-lanza-segundo-fo",
-    "tema": "cybersecurity"
-  },
-  {
-    "titulo": "OpenAI Apunta a Salir a Bolsa en 2027, Afirma Greg Brockman",
-    "url": "https://tecno.ar/2026-11-05-openai-apunta-a-salir-a-bolsa-en-2027-afirma-greg-brockman",
-    "tema": "brockman"
-  },
-  {
-    "titulo": "El Gobierno de EE. UU. Advierte Sobre Ciberamenaza Constante a Unidades de Refrigeración Críticas",
-    "url": "https://tecno.ar/2026-11-05-el-gobierno-de-ee-uu-advierte-sobre-ciberamenaza-constante-a",
-    "tema": "government"
   }
 ]
