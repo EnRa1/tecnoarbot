@@ -1,29 +1,5 @@
 [
   {
-    "titulo": "Vevo is shutting down in 2027",
-    "fecha": "2026-12-08T22:43:41.729165"
-  },
-  {
-    "titulo": "Making sense of Silicon Valley’s fears of broken web encryption",
-    "fecha": "2026-12-08T22:44:06.364095"
-  },
-  {
-    "titulo": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "fecha": "2026-12-08T22:44:38.631415"
-  },
-  {
-    "titulo": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-    "fecha": "2026-12-08T22:45:04.977241"
-  },
-  {
-    "titulo": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "fecha": "2026-12-08T22:45:42.616445"
-  },
-  {
-    "titulo": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-    "fecha": "2026-12-08T22:46:04.606692"
-  },
-  {
     "titulo": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
     "fecha": "2026-12-09T07:17:01.729496"
   },
@@ -142,5 +118,29 @@
   {
     "titulo": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
     "fecha": "2026-12-15T09:07:57.660586"
+  },
+  {
+    "titulo": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "fecha": "2026-12-16T05:20:47.087551"
+  },
+  {
+    "titulo": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+    "fecha": "2026-12-16T05:21:11.490805"
+  },
+  {
+    "titulo": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+    "fecha": "2026-12-16T05:21:37.185179"
+  },
+  {
+    "titulo": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "fecha": "2026-12-16T05:22:06.872646"
+  },
+  {
+    "titulo": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "fecha": "2026-12-16T05:22:55.284172"
+  },
+  {
+    "titulo": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "fecha": "2026-12-16T05:23:29.384052"
   }
 ]
