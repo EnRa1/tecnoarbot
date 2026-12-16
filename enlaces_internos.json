@@ -2,6 +2,36 @@
   {
     "titulo": "",
     "url": "https://tecno.ar/2026-12-16-",
+    "tema": "north"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-16-",
+    "tema": "energy"
+  },
+  {
+    "titulo": "Google cede ante la presión y permitirá a los colegios desactivar la inteligencia artificial",
+    "url": "https://tecno.ar/2026-12-16-google-cede-ante-la-presion-y-permitira-a-los-colegios-desac",
+    "tema": "google"
+  },
+  {
+    "titulo": "Cognition adquiere a la firma de seguridad Zellic para fortalecer sus herramientas contra ciberataques",
+    "url": "https://tecno.ar/2026-12-16-cognition-adquiere-a-la-firma-de-seguridad-zellic-para-forta",
+    "tema": "cognition"
+  },
+  {
+    "titulo": "La startup de ciberseguridad cyera recauda mil millones de dólares y alcanza una valoración récord",
+    "url": "https://tecno.ar/2026-12-16-la-startup-de-ciberseguridad-cyera-recauda-mil-millones-de-d",
+    "tema": "cyera"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-16-",
+    "tema": "home"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-16-",
     "tema": "nvidia"
   },
   {
@@ -968,35 +998,5 @@
     "titulo": "Nominal Triplica su Valuation a $3.000 Millones en Ocho Meses",
     "url": "https://tecno.ar/2026-11-09-nominal-triplica-su-valuation-a-3000-millones-en-ocho-meses",
     "tema": "valuation"
-  },
-  {
-    "titulo": "Anthropic Lanza Fable 5.2: Una IA Más Rápida y Económica con Desafíos Cognitivos",
-    "url": "https://tecno.ar/2026-11-09-anthropic-lanza-fable-52-una-ia-mas-rapida-y-economica-con-d",
-    "tema": "fable"
-  },
-  {
-    "titulo": "YouTube Vuelve a las Listas de Billboard Tras Cambios en Fórmula de Streaming",
-    "url": "https://tecno.ar/2026-11-09-youtube-vuelve-a-las-listas-de-billboard-tras-cambios-en-for",
-    "tema": "billboard"
-  },
-  {
-    "titulo": "Jensen Huang se Retira del Summit de ElevenLabs en Medio de Polémica Personal en Nvidia",
-    "url": "https://tecno.ar/2026-11-09-jensen-huang-se-retira-del-summit-de-elevenlabs-en-medio-de-",
-    "tema": "elevenlabs"
-  },
-  {
-    "titulo": "Fervo: La Geotermia que Atrae Casi $12 Mil Millones Impulsada por Centros de Datos de IA",
-    "url": "https://tecno.ar/2026-11-09-fervo-la-geotermia-que-atrae-casi-12-mil-millones-impulsada-",
-    "tema": "fervo"
-  },
-  {
-    "titulo": "Google Adquiere Proyecto de Centro de Datos de **Crusoe** en Wyoming Ante Desafíos de Construcción",
-    "url": "https://tecno.ar/2026-11-07-google-adquiere-proyecto-de-centro-de-datos-de-crusoe-en-wyo",
-    "tema": "crusoe"
-  },
-  {
-    "titulo": "Underdog Lidera la Carrera por Modelos de IA Compactos y Privados",
-    "url": "https://tecno.ar/2026-11-06-underdog-lidera-la-carrera-por-modelos-de-ia-compactos-y-pri",
-    "tema": "underdog"
   }
 ]
