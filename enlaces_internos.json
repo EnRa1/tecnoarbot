@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Google lanza titanium, su primer modelo avanzado de ciberseguridad",
+    "url": "https://tecno.ar/2026-12-17-google-lanza-titanium-su-primer-modelo-avanzado-de-cibersegu",
+    "tema": "titanium"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-17-",
+    "tema": "tesla"
+  },
+  {
+    "titulo": "La firma de capital de riesgo ribbit apunta a recaudar 1.500 millones de dólares mediante tres nuevos fondos",
+    "url": "https://tecno.ar/2026-12-17-la-firma-de-capital-de-riesgo-ribbit-apunta-a-recaudar-1500-",
+    "tema": "ribbit"
+  },
+  {
+    "titulo": "Ex empleados y researchers denuncian que OpenAI y Anthropic flexibilizaron normas de seguridad por competitividad",
+    "url": "https://tecno.ar/2026-12-17-ex-empleados-y-researchers-denuncian-que-openai-y-anthropic-",
+    "tema": "researchers"
+  },
+  {
+    "titulo": "Meta actualiza su agente de inteligencia artificial muse con herramientas de generación de medios",
+    "url": "https://tecno.ar/2026-12-17-meta-actualiza-su-agente-de-inteligencia-artificial-muse-con",
+    "tema": "muse"
+  },
+  {
+    "titulo": "El futuro de Apple queda en duda tras el freno comercial al Vision Pro",
+    "url": "https://tecno.ar/2026-12-17-el-futuro-de-apple-queda-en-duda-tras-el-freno-comercial-al-",
+    "tema": "apple"
+  },
+  {
     "titulo": "",
     "url": "https://tecno.ar/2026-12-16-",
     "tema": "north"
@@ -968,35 +998,5 @@
     "titulo": "Anthropic Presenta Claude Meetings para Optimizar la Productividad Empresarial",
     "url": "https://tecno.ar/2026-11-10-anthropic-presenta-claude-meetings-para-optimizar-la-product",
     "tema": "claude"
-  },
-  {
-    "titulo": "OpenAI Lanza Perfiles y Hub de Business para Empresas en ChatGPT",
-    "url": "https://tecno.ar/2026-11-10-openai-lanza-perfiles-y-hub-de-business-para-empresas-en-cha",
-    "tema": "business"
-  },
-  {
-    "titulo": "Wyndham Expone Datos de Millones por Fallo de Security en su App Android",
-    "url": "https://tecno.ar/2026-11-10-wyndham-expone-datos-de-millones-por-fallo-de-security-en-su",
-    "tema": "security"
-  },
-  {
-    "titulo": "Jensen Huang de Nvidia en el Ojo de la Tormenta: Firma de Crisis, Espionaje y Scandals Corporativos",
-    "url": "https://tecno.ar/2026-11-10-jensen-huang-de-nvidia-en-el-ojo-de-la-tormenta-firma-de-cri",
-    "tema": "scandals"
-  },
-  {
-    "titulo": "Anthropic Avanza con su OPI Pese a la Volatilidad del Mercado de IA",
-    "url": "https://tecno.ar/2026-11-10-anthropic-avanza-con-su-opi-pese-a-la-volatilidad-del-mercad",
-    "tema": "anthropic"
-  },
-  {
-    "titulo": "Francia Acusa a Irán de Ciberataques Masivos a Congeladores en Europa",
-    "url": "https://tecno.ar/2026-11-09-francia-acusa-a-iran-de-ciberataques-masivos-a-congeladores-",
-    "tema": "iran"
-  },
-  {
-    "titulo": "Nominal Triplica su Valuation a $3.000 Millones en Ocho Meses",
-    "url": "https://tecno.ar/2026-11-09-nominal-triplica-su-valuation-a-3000-millones-en-ocho-meses",
-    "tema": "valuation"
   }
 ]
