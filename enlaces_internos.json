@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Mercor confirma pausa en proyectos tras incidente de seguridad",
+    "url": "https://tecno.ar/2026-12-18-mercor-confirma-pausa-en-proyectos-tras-incidente-de-segurid",
+    "tema": "mercor"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-18-",
+    "tema": "scout"
+  },
+  {
+    "titulo": "SpaceXAI enfrenta una demanda por homicidio culposo tras un caso vinculado a Grok",
+    "url": "https://tecno.ar/2026-12-18-spacexai-enfrenta-una-demanda-por-homicidio-culposo-tras-un-",
+    "tema": "grok"
+  },
+  {
+    "titulo": "Un Tesla Cybercab autónomo sufre un inesperado crash en Texas",
+    "url": "https://tecno.ar/2026-12-18-un-tesla-cybercab-autonomo-sufre-un-inesperado-crash-en-texa",
+    "tema": "crash"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-18-",
+    "tema": "india"
+  },
+  {
+    "titulo": "Thinking Machines Lab lanza un modelo multimodal en tiempo real",
+    "url": "https://tecno.ar/2026-12-18-thinking-machines-lab-lanza-un-modelo-multimodal-en-tiempo-r",
+    "tema": "time"
+  },
+  {
     "titulo": "TikTok recibe una multa histórica de 2.000 millones de euros en la Unión Europea over el diseño adictivo de su plataforma",
     "url": "https://tecno.ar/2026-12-17-tiktok-recibe-una-multa-historica-de-2000-millones-de-euros-",
     "tema": "over"
@@ -968,35 +998,5 @@
     "titulo": "Nectar Lanza un Agente de IA para Automatizar el Marketing de Influencers",
     "url": "https://tecno.ar/2026-11-12-nectar-lanza-un-agente-de-ia-para-automatizar-el-marketing-d",
     "tema": "nectar"
-  },
-  {
-    "titulo": "Cambio Estratégico en la Cúpula de Infraestructura de Meta: Santosh Janardhan Cede el Relevo",
-    "url": "https://tecno.ar/2026-11-12-cambio-estrategico-en-la-cupula-de-infraestructura-de-meta-s",
-    "tema": "meta"
-  },
-  {
-    "titulo": "El Futuro de Jensen Huang en Nvidia Pende de un Hilo Ante Investigación por Infidelidad y Espionaje",
-    "url": "https://tecno.ar/2026-11-12-el-futuro-de-jensen-huang-en-nvidia-pende-de-un-hilo-ante-in",
-    "tema": "huang"
-  },
-  {
-    "titulo": "Acciones de Nvidia Caen Mientras la Junta Investiga a Jensen Huang por Infidelidad y Sospechas de Espionaje",
-    "url": "https://tecno.ar/2026-11-11-acciones-de-nvidia-caen-mientras-la-junta-investiga-a-jensen",
-    "tema": "nvidia"
-  },
-  {
-    "titulo": "Plurai Recauda $13M para Reforzar la Fiabilidad de los **Agents** de IA con Simulaciones",
-    "url": "https://tecno.ar/2026-11-11-plurai-recauda-13m-para-reforzar-la-fiabilidad-de-los-agents",
-    "tema": "agents"
-  },
-  {
-    "titulo": "Databricks Lanza Genie, un Agente de IA para Liderazgo Empresarial que Revela la \"Verdad sin Filtros\"",
-    "url": "https://tecno.ar/2026-11-11-databricks-lanza-genie-un-agente-de-ia-para-liderazgo-empres",
-    "tema": "databricks"
-  },
-  {
-    "titulo": "OpenAI Alcanza Hito Histórico: Supera los $10 Mil Millones en Revenue Trimestral",
-    "url": "https://tecno.ar/2026-11-11-openai-alcanza-hito-historico-supera-los-10-mil-millones-en-",
-    "tema": "revenue"
   }
 ]
