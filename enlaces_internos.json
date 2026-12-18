@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Disfruta de las mejores ofertas tecnológicas en dispositivos amazon para estas fiestas</timing> <!-- Corregido el título según formato estándar -->\n<titulo>Disfruta de las mejores ofertas tecnológicas en dispositivos amazon para estas fiestas",
+    "url": "https://tecno.ar/2026-12-18-disfruta-de-las-mejores-ofertas-tecnologicas-en-dispositivos",
+    "tema": "amazon"
+  },
+  {
+    "titulo": "Poncle lanza Vampire Party, un juego de fiesta multijugador",
+    "url": "https://tecno.ar/2026-12-18-poncle-lanza-vampire-party-un-juego-de-fiesta-multijugador",
+    "tema": "vampire"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-18-",
+    "tema": "chatgpt"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-18-",
+    "tema": "software"
+  },
+  {
+    "titulo": "El calendario de eventos para 2027 que prepara techcrunch",
+    "url": "https://tecno.ar/2026-12-18-el-calendario-de-eventos-para-2027-que-prepara-techcrunch",
+    "tema": "techcrunch"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-18-",
+    "tema": "anthropic"
+  },
+  {
     "titulo": "",
     "url": "https://tecno.ar/2026-12-18-",
     "tema": "google"
@@ -967,36 +997,6 @@
   {
     "titulo": "Jensen Huang de Nvidia Renuncia en Medio de Escándalo por Espionaje y Asuntos Personales",
     "url": "https://tecno.ar/2026-11-13-jensen-huang-de-nvidia-renuncia-en-medio-de-escandalo-por-es",
-    "tema": "huang"
-  },
-  {
-    "titulo": "ChatGPT Ahora Puede Hacer Compras por Ti con su Nueva Cartera Digital",
-    "url": "https://tecno.ar/2026-11-13-chatgpt-ahora-puede-hacer-compras-por-ti-con-su-nueva-carter",
-    "tema": "chatgpt"
-  },
-  {
-    "titulo": "Chips Banneados de Nvidia Potencian la IA China en Medio de un Escándalo Corporativo",
-    "url": "https://tecno.ar/2026-11-13-chips-banneados-de-nvidia-potencian-la-ia-china-en-medio-de-",
-    "tema": "nvidia"
-  },
-  {
-    "titulo": "SoftBank Sufre Pérdidas Millonarias por Apuesta Energética de Gas Natural para la IA",
-    "url": "https://tecno.ar/2026-11-12-softbank-sufre-perdidas-millonarias-por-apuesta-energetica-d",
-    "tema": "softbank"
-  },
-  {
-    "titulo": "United Airlines Bloquea Agentes de IA en Reservas por Ciberseguridad y Regulaciones de Aerolíneas",
-    "url": "https://tecno.ar/2026-11-12-united-airlines-bloquea-agentes-de-ia-en-reservas-por-cibers",
-    "tema": "airlines"
-  },
-  {
-    "titulo": "Hugging Face Reafirma Compromiso con la IA de Código Abierto Tras la Salida de Jensen Huang de Nvidia",
-    "url": "https://tecno.ar/2026-11-12-hugging-face-reafirma-compromiso-con-la-ia-de-codigo-abierto",
-    "tema": "hugging"
-  },
-  {
-    "titulo": "Jensen Huang Renuncia a Nvidia en Medio de Escándalo por Espionaje y Pone en Duda el Futuro del Código Abierto",
-    "url": "https://tecno.ar/2026-11-12-jensen-huang-renuncia-a-nvidia-en-medio-de-escandalo-por-esp",
     "tema": "huang"
   }
 ]
