@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "OpenAI expande la función de control por voz Skydive en la aplicación de chatgpt para Windows",
+    "url": "https://tecno.ar/2026-12-19-openai-expande-la-funcion-de-control-por-voz-skydive-en-la-a",
+    "tema": "chatgpt"
+  },
+  {
+    "titulo": "Googlebooks incorpora herramientas de support para aplicaciones de escritorio y Linux",
+    "url": "https://tecno.ar/2026-12-19-googlebooks-incorpora-herramientas-de-support-para-aplicacio",
+    "tema": "support"
+  },
+  {
+    "titulo": "La EFF exige a google permitir la desactivación de la inteligencia artificial",
+    "url": "https://tecno.ar/2026-12-19-la-eff-exige-a-google-permitir-la-desactivacion-de-la-inteli",
+    "tema": "google"
+  },
+  {
+    "titulo": "El rendimiento financiero de sequoia revela los desafíos del mercado de capitales de riesgo",
+    "url": "https://tecno.ar/2026-12-19-el-rendimiento-financiero-de-sequoia-revela-los-desafios-del",
+    "tema": "sequoia"
+  },
+  {
+    "titulo": "Por qué una star de la inversión no teme al apocalipsis de ciberseguridad por IA",
+    "url": "https://tecno.ar/2026-12-19-por-que-una-star-de-la-inversion-no-teme-al-apocalipsis-de-c",
+    "tema": "star"
+  },
+  {
+    "titulo": "Una investigación pone en duda el origen genético de los famosos wolves de Colossal",
+    "url": "https://tecno.ar/2026-12-19-una-investigacion-pone-en-duda-el-origen-genetico-de-los-fam",
+    "tema": "wolves"
+  },
+  {
     "titulo": "Disfruta de las mejores ofertas tecnológicas en dispositivos amazon para estas fiestas</timing> <!-- Corregido el título según formato estándar -->\n<titulo>Disfruta de las mejores ofertas tecnológicas en dispositivos amazon para estas fiestas",
     "url": "https://tecno.ar/2026-12-18-disfruta-de-las-mejores-ofertas-tecnologicas-en-dispositivos",
     "tema": "amazon"
@@ -968,35 +998,5 @@
     "titulo": "Apple Refuerza la Seguridad en macOS frente a Agentes de IA",
     "url": "https://tecno.ar/2026-11-16-apple-refuerza-la-seguridad-en-macos-frente-a-agentes-de-ia",
     "tema": "apple"
-  },
-  {
-    "titulo": "La FAA Grounda Todos los **Flights** en EE.UU. por Fallo Técnico y Motivos de Seguridad",
-    "url": "https://tecno.ar/2026-11-14-la-faa-grounda-todos-los-flights-en-eeuu-por-fallo-tecnico-y",
-    "tema": "flights"
-  },
-  {
-    "titulo": "La Renuncia de Jensen Huang en Nvidia Sacude el Ecosistema de Financiación de Startups de IA",
-    "url": "https://tecno.ar/2026-11-14-la-renuncia-de-jensen-huang-en-nvidia-sacude-el-ecosistema-d",
-    "tema": "jensen"
-  },
-  {
-    "titulo": "Amazon Renueva su Línea Kindle con el Colorsoft Premium",
-    "url": "https://tecno.ar/2026-11-14-amazon-renueva-su-linea-kindle-con-el-colorsoft-premium",
-    "tema": "kindle"
-  },
-  {
-    "titulo": "ElevenLabs Presenta ElevenAI: Innovación en la Gestión de Meeting con IA",
-    "url": "https://tecno.ar/2026-11-13-elevenlabs-presenta-elevenai-innovacion-en-la-gestion-de-mee",
-    "tema": "meeting"
-  },
-  {
-    "titulo": "Uber confirma robo de miles de licencias de conducir tras brecha de seguridad en proveedor",
-    "url": "https://tecno.ar/2026-11-13-uber-confirma-robo-de-miles-de-licencias-de-conducir-tras-br",
-    "tema": "uber"
-  },
-  {
-    "titulo": "Jensen Huang de Nvidia Renuncia en Medio de Escándalo por Espionaje y Asuntos Personales",
-    "url": "https://tecno.ar/2026-11-13-jensen-huang-de-nvidia-renuncia-en-medio-de-escandalo-por-es",
-    "tema": "huang"
   }
 ]
