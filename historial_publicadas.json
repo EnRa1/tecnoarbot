@@ -1,29 +1,5 @@
 [
   {
-    "titulo": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "fecha": "2026-12-12T04:41:19.675709"
-  },
-  {
-    "titulo": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "fecha": "2026-12-12T04:41:43.173145"
-  },
-  {
-    "titulo": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-    "fecha": "2026-12-12T04:42:06.341257"
-  },
-  {
-    "titulo": "Threads gets its own version of Instagram’s ‘Close Friends’",
-    "fecha": "2026-12-12T04:42:26.823393"
-  },
-  {
-    "titulo": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "fecha": "2026-12-12T04:42:49.456849"
-  },
-  {
-    "titulo": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "fecha": "2026-12-12T04:43:12.306214"
-  },
-  {
     "titulo": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
     "fecha": "2026-12-15T09:02:26.915711"
   },
@@ -222,5 +198,29 @@
   {
     "titulo": "ChatGPT’s Skydive voice control is now on Windows",
     "fecha": "2026-12-19T01:48:08.623577"
+  },
+  {
+    "titulo": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "fecha": "2026-12-21T20:31:54.204598"
+  },
+  {
+    "titulo": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "fecha": "2026-12-21T20:32:29.885904"
+  },
+  {
+    "titulo": "Another AI employee leaves Google over frontier pacing concerns",
+    "fecha": "2026-12-21T20:33:01.411518"
+  },
+  {
+    "titulo": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "fecha": "2026-12-21T20:33:30.859844"
+  },
+  {
+    "titulo": "Proton takes on Google Translate with a privacy-focused translation service",
+    "fecha": "2026-12-21T20:34:09.757480"
+  },
+  {
+    "titulo": "Earendil releases Pi Roam, an open source agentic operating system",
+    "fecha": "2026-12-21T20:34:46.459809"
   }
 ]

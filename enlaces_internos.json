@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-21-",
+    "tema": "open"
+  },
+  {
+    "titulo": "Proton lanza su propia alternativa centrada en la privacidad para competir en el mercado de translate",
+    "url": "https://tecno.ar/2026-12-21-proton-lanza-su-propia-alternativa-centrada-en-la-privacidad",
+    "tema": "translate"
+  },
+  {
+    "titulo": "OpenAI presenta Voyager y permite el acceso a su modelo GPT-Ada para socios selectos",
+    "url": "https://tecno.ar/2026-12-21-openai-presenta-voyager-y-permite-el-acceso-a-su-modelo-gpt-",
+    "tema": "openai"
+  },
+  {
+    "titulo": "Un alto investigador renuncia a google por el ritmo acelerado de la inteligencia artificial",
+    "url": "https://tecno.ar/2026-12-21-un-alto-investigador-renuncia-a-google-por-el-ritmo-acelerad",
+    "tema": "google"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-21-",
+    "tema": "sonnet"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-21-",
+    "tema": "google"
+  },
+  {
     "titulo": "OpenAI expande la función de control por voz Skydive en la aplicación de chatgpt para Windows",
     "url": "https://tecno.ar/2026-12-19-openai-expande-la-funcion-de-control-por-voz-skydive-en-la-a",
     "tema": "chatgpt"
@@ -968,35 +998,5 @@
     "titulo": "Corma, la Startup de IA que Alcanza los Mil Millones en el Sector de la Cybersecurity",
     "url": "https://tecno.ar/2026-11-17-corma-la-startup-de-ia-que-alcanza-los-mil-millones-en-el-se",
     "tema": "cybersecurity"
-  },
-  {
-    "titulo": "Tesla Realiza Megainversión de 3.000 Millones en Berlín para Impulsar el Cybercab",
-    "url": "https://tecno.ar/2026-11-16-tesla-realiza-megainversion-de-3000-millones-en-berlin-para-",
-    "tema": "tesla"
-  },
-  {
-    "titulo": "Island: La Innovadora App que Gamifica el Control de **Tu** Tiempo de Pantalla",
-    "url": "https://tecno.ar/2026-11-16-island-la-innovadora-app-que-gamifica-el-control-de-tu-tiemp",
-    "tema": "your"
-  },
-  {
-    "titulo": "Apple Presenta \"Face Unlock\" para iPhone Duo en iOS 27.3: Una Nueva Cara para el Desbloqueo Plegable",
-    "url": "https://tecno.ar/2026-11-16-apple-presenta-face-unlock-para-iphone-duo-en-ios-273-una-nu",
-    "tema": "face"
-  },
-  {
-    "titulo": "Brecha de Datos Afecta a Casi 150.000 Conductores de Uber por Fallo en Proveedor Externo",
-    "url": "https://tecno.ar/2026-11-16-brecha-de-datos-afecta-a-casi-150000-conductores-de-uber-por",
-    "tema": "uber"
-  },
-  {
-    "titulo": "California Demanda a OpenAI por Incidentes de \"Agentes Rebeldes\" en sus Sistemas",
-    "url": "https://tecno.ar/2026-11-16-california-demanda-a-openai-por-incidentes-de-agentes-rebeld",
-    "tema": "openai"
-  },
-  {
-    "titulo": "Apple Refuerza la Seguridad en macOS frente a Agentes de IA",
-    "url": "https://tecno.ar/2026-11-16-apple-refuerza-la-seguridad-en-macos-frente-a-agentes-de-ia",
-    "tema": "apple"
   }
 ]
