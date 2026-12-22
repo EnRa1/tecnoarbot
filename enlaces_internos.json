@@ -1,5 +1,30 @@
 [
   {
+    "titulo": "Una nonprofit exige frenar el asistente Muse de Meta en WhatsApp",
+    "url": "https://tecno.ar/2026-12-22-una-nonprofit-exige-frenar-el-asistente-muse-de-meta-en-what",
+    "tema": "nonprofit"
+  },
+  {
+    "titulo": "Las restricciones en herramientas de inteligencia artificial reabren un nuevo debate sobre el futuro de crypto",
+    "url": "https://tecno.ar/2026-12-22-las-restricciones-en-herramientas-de-inteligencia-artificial",
+    "tema": "crypto"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-22-",
+    "tema": "muse"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-22-",
+    "tema": "coding"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-22-",
+    "tema": "weride"
+  },
+  {
     "titulo": "OpenAI shut down E1M1 model after their AI agents prioritized chip work and built a wedding",
     "url": "https://tecno.ar/2026-12-22-openai-shut-down-e1m1-model-after-their-ai-agents-prioritize",
     "tema": "their"
@@ -973,30 +998,5 @@
     "titulo": "Elon Musk se Desmarca de la Etiqueta MAGA Pese a Su Pasado Apoyo y Simbología",
     "url": "https://tecno.ar/2026-11-19-elon-musk-se-desmarca-de-la-etiqueta-maga-pese-a-su-pasado-a",
     "tema": "maga"
-  },
-  {
-    "titulo": "Satya Nadella Explica la Reorganización de Microsoft Impulsada por la IA",
-    "url": "https://tecno.ar/2026-11-19-satya-nadella-explica-la-reorganizacion-de-microsoft-impulsa",
-    "tema": "microsoft"
-  },
-  {
-    "titulo": "Sam Altman de OpenAI: \"Las Personas Deben Permanecer al Mando del Futuro de la IA\"",
-    "url": "https://tecno.ar/2026-11-18-sam-altman-de-openai-las-personas-deben-permanecer-al-mando-",
-    "tema": "altman"
-  },
-  {
-    "titulo": "HBO Confirma Emisión de Documental Crítico sobre Elon Musk a Pesar de Inversión de $1.000 Millones",
-    "url": "https://tecno.ar/2026-11-18-hbo-confirma-emision-de-documental-critico-sobre-elon-musk-a",
-    "tema": "musk"
-  },
-  {
-    "titulo": "Bancos Redoblan Apuesta: Si Usas IA, Ellos Asumen el Riesgo de Hacks",
-    "url": "https://tecno.ar/2026-11-18-bancos-redoblan-apuesta-si-usas-ia-ellos-asumen-el-riesgo-de",
-    "tema": "they"
-  },
-  {
-    "titulo": "Google Lanza \"Hilos Temporales\" para su AI Mode en Search, Prometiendo Mayor Privacidad",
-    "url": "https://tecno.ar/2026-11-18-google-lanza-hilos-temporales-para-su-ai-mode-en-search-prom",
-    "tema": "search"
   }
 ]

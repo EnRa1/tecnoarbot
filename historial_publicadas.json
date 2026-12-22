@@ -1,29 +1,5 @@
 [
   {
-    "titulo": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-    "fecha": "2026-12-15T09:02:26.915711"
-  },
-  {
-    "titulo": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "fecha": "2026-12-15T09:06:14.870942"
-  },
-  {
-    "titulo": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-    "fecha": "2026-12-15T09:06:40.633255"
-  },
-  {
-    "titulo": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "fecha": "2026-12-15T09:07:04.164572"
-  },
-  {
-    "titulo": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "fecha": "2026-12-15T09:07:29.057772"
-  },
-  {
-    "titulo": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "fecha": "2026-12-15T09:07:57.660586"
-  },
-  {
     "titulo": "Meta brings Muse to India after forcing Instinct off WhatsApp",
     "fecha": "2026-12-16T05:20:47.087551"
   },
@@ -246,5 +222,25 @@
   {
     "titulo": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
     "fecha": "2026-12-22T03:39:34.811961"
+  },
+  {
+    "titulo": "Uber and WeRide expand self-driving vehicle partnership to London",
+    "fecha": "2026-12-22T18:27:21.635632"
+  },
+  {
+    "titulo": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "fecha": "2026-12-22T18:27:53.264429"
+  },
+  {
+    "titulo": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "fecha": "2026-12-22T18:29:31.561921"
+  },
+  {
+    "titulo": "Are we in the middle of the next crypto war?",
+    "fecha": "2026-12-22T18:30:11.027367"
+  },
+  {
+    "titulo": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "fecha": "2026-12-22T18:31:03.702976"
   }
 ]
