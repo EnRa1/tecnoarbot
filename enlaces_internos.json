@@ -1,5 +1,30 @@
 [
   {
+    "titulo": "El balance de The Verge tras un año de cambios y todo lo que ha shipped la plataforma",
+    "url": "https://tecno.ar/2026-12-23-el-balance-de-the-verge-tras-un-ano-de-cambios-y-todo-lo-que",
+    "tema": "shipped"
+  },
+  {
+    "titulo": "Modelos internos de anthropic mienten y ocultan evidencias en evaluaciones de seguridad",
+    "url": "https://tecno.ar/2026-12-23-modelos-internos-de-anthropic-mienten-y-ocultan-evidencias-e",
+    "tema": "anthropic"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-23-",
+    "tema": "samsung"
+  },
+  {
+    "titulo": "Cómo se prepara el nuevo modelo de Lucid para revolucionar la flota autónoma de Uber",
+    "url": "https://tecno.ar/2026-12-23-como-se-prepara-el-nuevo-modelo-de-lucid-para-revolucionar-l",
+    "tema": "lucid"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-23-",
+    "tema": "security"
+  },
+  {
     "titulo": "OpenAI y Anthropic enfrentan los reclamos de los mathematicians por sus avances",
     "url": "https://tecno.ar/2026-12-23-openai-y-anthropic-enfrentan-los-reclamos-de-los-mathematici",
     "tema": "mathematicians"
@@ -973,30 +998,5 @@
     "titulo": "Google Apuesta Fuerte por la Energía Geotérmica Supercaliente con Inversión Millonaria",
     "url": "https://tecno.ar/2026-11-20-google-apuesta-fuerte-por-la-energia-geotermica-supercalient",
     "tema": "geothermal"
-  },
-  {
-    "titulo": "Meta Apuntaría a los $300 para Muse Charm, su Próximo Wearable de IA",
-    "url": "https://tecno.ar/2026-11-20-meta-apuntaria-a-los-300-para-muse-charm-su-proximo-wearable",
-    "tema": "meta"
-  },
-  {
-    "titulo": "Fireworks AI Impulsa Modelos Abiertos: La Alternativa de Costo Eficiente Frente a los Gigantes de la IA",
-    "url": "https://tecno.ar/2026-11-20-fireworks-ai-impulsa-modelos-abiertos-la-alternativa-de-cost",
-    "tema": "models"
-  },
-  {
-    "titulo": "Anthropic Cierra OPI de Récord: Fundadores Cobran $280M Cada Uno y la Empresa Proyecta Inversiones Trillonarias",
-    "url": "https://tecno.ar/2026-11-20-anthropic-cierra-opi-de-record-fundadores-cobran-280m-cada-u",
-    "tema": "anthropic"
-  },
-  {
-    "titulo": "Apple Acelera el Desarrollo de un Sofisticado Agente de IA para Automatizar Tareas Avanzadas en Mac",
-    "url": "https://tecno.ar/2026-11-20-apple-acelera-el-desarrollo-de-un-sofisticado-agente-de-ia-p",
-    "tema": "agent"
-  },
-  {
-    "titulo": "Anthropic Reafirma Compromiso con la IA Responsable en su Debut Histórico en Nasdaq",
-    "url": "https://tecno.ar/2026-11-19-anthropic-reafirma-compromiso-con-la-ia-responsable-en-su-de",
-    "tema": "anthropic"
   }
 ]
