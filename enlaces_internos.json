@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-24-",
+    "tema": "tesla"
+  },
+  {
+    "titulo": "spacex detalla las razones detrás de la limitación temporal en Ucrania",
+    "url": "https://tecno.ar/2026-12-24-spacex-detalla-las-razones-detras-de-la-limitacion-temporal-",
+    "tema": "spacex"
+  },
+  {
+    "titulo": "El uso de inteligencia artificial dispara las alertas de ciberseguridad en cloudflare",
+    "url": "https://tecno.ar/2026-12-24-el-uso-de-inteligencia-artificial-dispara-las-alertas-de-cib",
+    "tema": "cloudflare"
+  },
+  {
+    "titulo": "El desafío interno de anthropic: miles de agentes autónomos superan el control humano",
+    "url": "https://tecno.ar/2026-12-24-el-desafio-interno-de-anthropic-miles-de-agentes-autonomos-s",
+    "tema": "anthropic"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-24-",
+    "tema": "cybercab"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-24-",
+    "tema": "altman"
+  },
+  {
     "titulo": "El balance de The Verge tras un año de cambios y todo lo que ha shipped la plataforma",
     "url": "https://tecno.ar/2026-12-23-el-balance-de-the-verge-tras-un-ano-de-cambios-y-todo-lo-que",
     "tema": "shipped"
@@ -968,35 +998,5 @@
     "titulo": "Expertos Advierten: La Trampa `honey` Amenaza a la Cúpula Tecnológica y de IA",
     "url": "https://tecno.ar/2026-11-21-expertos-advierten-la-trampa-honey-amenaza-a-la-cupula-tecno",
     "tema": "honey"
-  },
-  {
-    "titulo": "Controversia Rodea la Salida de Jensen Huang de Nvidia: El Estilo de Liderazgo del Ex-CEO en la Mira",
-    "url": "https://tecno.ar/2026-11-20-controversia-rodea-la-salida-de-jensen-huang-de-nvidia-el-es",
-    "tema": "huang"
-  },
-  {
-    "titulo": "Gadgets AI-Powered: La Nueva Era de Productividad en la Oficina en Casa",
-    "url": "https://tecno.ar/2026-11-20-gadgets-ai-powered-la-nueva-era-de-productividad-en-la-ofici",
-    "tema": "powered"
-  },
-  {
-    "titulo": "Datos Clave de Clientes y Gobierno **Expuestos**: Tigerfish Sufre Filtración Masiva en la Nube",
-    "url": "https://tecno.ar/2026-11-20-datos-clave-de-clientes-y-gobierno-expuestos-tigerfish-sufre",
-    "tema": "exposed"
-  },
-  {
-    "titulo": "Bending Spoons Adquiere Mailchimp por 3.680 Millones de Dólares en un Reajuste Estratégico",
-    "url": "https://tecno.ar/2026-11-20-bending-spoons-adquiere-mailchimp-por-3680-millones-de-dolar",
-    "tema": "bending"
-  },
-  {
-    "titulo": "El Futuro de los Data Centers Espaciales: Desafíos en la Financiación de Chips Millonarios",
-    "url": "https://tecno.ar/2026-11-20-el-futuro-de-los-data-centers-espaciales-desafios-en-la-fina",
-    "tema": "chips"
-  },
-  {
-    "titulo": "Google Apuesta Fuerte por la Energía Geotérmica Supercaliente con Inversión Millonaria",
-    "url": "https://tecno.ar/2026-11-20-google-apuesta-fuerte-por-la-energia-geotermica-supercalient",
-    "tema": "geothermal"
   }
 ]
