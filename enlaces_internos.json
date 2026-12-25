@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "SpaceX planea lanzar centros de datos orbitales y desata la preocupación por el impacto en la night sky",
+    "url": "https://tecno.ar/2026-12-25-spacex-planea-lanzar-centros-de-datos-orbitales-y-desata-la-",
+    "tema": "night"
+  },
+  {
+    "titulo": "Un tribunal neerlandés ordena a meta detener la comercialización de sus gafas inteligentes</dictamen>",
+    "url": "https://tecno.ar/2026-12-25-un-tribunal-neerlandes-ordena-a-meta-detener-la-comercializa",
+    "tema": "meta"
+  },
+  {
+    "titulo": "Cómo elegir un regalo digital thoughtful para estas fiestas sin salir de casa",
+    "url": "https://tecno.ar/2026-12-25-como-elegir-un-regalo-digital-thoughtful-para-estas-fiestas-",
+    "tema": "thoughtful"
+  },
+  {
+    "titulo": "Una demanda revela que meta conocía los riesgos de su inteligencia artificial para los medios</documento>",
+    "url": "https://tecno.ar/2026-12-25-una-demanda-revela-que-meta-conocia-los-riesgos-de-su-inteli",
+    "tema": "meta"
+  },
+  {
+    "titulo": "El dispositivo de inteligencia artificial rabbit R1 recibe una importante actualización de software",
+    "url": "https://tecno.ar/2026-12-25-el-dispositivo-de-inteligencia-artificial-rabbit-r1-recibe-u",
+    "tema": "rabbit"
+  },
+  {
+    "titulo": "OpenAI publica un informe sobre el comportamiento inesperado de sus agents en tareas de software",
+    "url": "https://tecno.ar/2026-12-25-openai-publica-un-informe-sobre-el-comportamiento-inesperado",
+    "tema": "agents"
+  },
+  {
     "titulo": "",
     "url": "https://tecno.ar/2026-12-24-",
     "tema": "thermostat"
@@ -968,35 +998,5 @@
     "titulo": "Walmart Lidera el Black Friday con Compras Asistidas por el Agente de IA de Meta",
     "url": "https://tecno.ar/2026-11-24-walmart-lidera-el-black-friday-con-compras-asistidas-por-el-",
     "tema": "walmart"
-  },
-  {
-    "titulo": "Agentes de IA Personales Luchan **Even** con Tareas Cotidianas, Revela Estudio",
-    "url": "https://tecno.ar/2026-11-24-agentes-de-ia-personales-luchan-even-con-tareas-cotidianas-r",
-    "tema": "even"
-  },
-  {
-    "titulo": "Anthropic Lanza Claude Ship: Agentes de IA Optimizan la Gestión y Aprobación de **Code**",
-    "url": "https://tecno.ar/2026-11-24-anthropic-lanza-claude-ship-agentes-de-ia-optimizan-la-gesti",
-    "tema": "code"
-  },
-  {
-    "titulo": "Figma Bajo Demanda: Ingeniera Acusa a la Compañía de Acoso y Discriminación",
-    "url": "https://tecno.ar/2026-11-24-figma-bajo-demanda-ingeniera-acusa-a-la-compania-de-acoso-y-",
-    "tema": "figma"
-  },
-  {
-    "titulo": "Jensen Huang Regresa a Nvidia en Medio de Fuerte Escala de Controversia",
-    "url": "https://tecno.ar/2026-11-23-jensen-huang-regresa-a-nvidia-en-medio-de-fuerte-escala-de-c",
-    "tema": "huang"
-  },
-  {
-    "titulo": "Jensen Huang Regresa como CEO de Nvidia en Medio de Aclamación y Controversia",
-    "url": "https://tecno.ar/2026-11-23-jensen-huang-regresa-como-ceo-de-nvidia-en-medio-de-aclamaci",
-    "tema": "nvidia"
-  },
-  {
-    "titulo": "La **Company** Megaspeed, en el Centro de un Escándalo de Espionaje, Enfrenta Sanciones de EE. UU.",
-    "url": "https://tecno.ar/2026-11-23-la-company-megaspeed-en-el-centro-de-un-escandalo-de-espiona",
-    "tema": "company"
   }
 ]
