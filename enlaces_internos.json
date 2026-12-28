@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Las propuestas más destacadas del Startup Battlefield 200 de TechCrunch",
+    "url": "https://tecno.ar/2026-12-28-las-propuestas-mas-destacadas-del-startup-battlefield-200-de",
+    "tema": "startup"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-28-",
+    "tema": "hinge"
+  },
+  {
+    "titulo": "El auge de la inteligencia artificial impulsa nuevos dispositivos de dictation en el mercado",
+    "url": "https://tecno.ar/2026-12-28-el-auge-de-la-inteligencia-artificial-impulsa-nuevos-disposi",
+    "tema": "dictation"
+  },
+  {
+    "titulo": "Cinco lecciones clave para los founders de tecnológicas frente a la expansión de los gigantes",
+    "url": "https://tecno.ar/2026-12-28-cinco-lecciones-clave-para-los-founders-de-tecnologicas-fren",
+    "tema": "founders"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-28-",
+    "tema": "megaspeed"
+  },
+  {
+    "titulo": "OpenAI propone utilizar una métrica de word para frenar el avance de la inteligencia artificial",
+    "url": "https://tecno.ar/2026-12-28-openai-propone-utilizar-una-metrica-de-word-para-frenar-el-a",
+    "tema": "word"
+  },
+  {
     "titulo": "El éxodo de ingenieros por seguridad en inteligencia artificial marca un punto de inflexión este year",
     "url": "https://tecno.ar/2026-12-26-el-exodo-de-ingenieros-por-seguridad-en-inteligencia-artific",
     "tema": "year"
@@ -968,35 +998,5 @@
     "titulo": "El Tesla Cybertruck, Pese a su Futura Cancelación, Lidera el Mercado de Usados",
     "url": "https://tecno.ar/2026-11-25-el-tesla-cybertruck-pese-a-su-futura-cancelacion-lidera-el-m",
     "tema": "tesla"
-  },
-  {
-    "titulo": "Jensen Huang Admite Romper el Code de Conducta de Nvidia: Un Desafío Ético y Cultural",
-    "url": "https://tecno.ar/2026-11-25-jensen-huang-admite-romper-el-code-de-conducta-de-nvidia-un-",
-    "tema": "code"
-  },
-  {
-    "titulo": "OpenAI Unifica Chat y Trabajo en ChatGPT: ¿Menos Uso para Usuarios Intensivos?",
-    "url": "https://tecno.ar/2026-11-25-openai-unifica-chat-y-trabajo-en-chatgpt-menos-uso-para-usua",
-    "tema": "openai"
-  },
-  {
-    "titulo": "Jensen Huang Muestra Remordimiento y Agradecimiento en su Regreso a Nvidia",
-    "url": "https://tecno.ar/2026-11-25-jensen-huang-muestra-remordimiento-y-agradecimiento-en-su-re",
-    "tema": "huang"
-  },
-  {
-    "titulo": "Jensen Huang, tras su regreso a Nvidia, descarta planes de sucesión por \"jerarquía innecesaria\"",
-    "url": "https://tecno.ar/2026-11-25-jensen-huang-tras-su-regreso-a-nvidia-descarta-planes-de-suc",
-    "tema": "huang"
-  },
-  {
-    "titulo": "Trump Contempla Indulto para Jensen Huang Ante Escándalo en Nvidia",
-    "url": "https://tecno.ar/2026-11-25-trump-contempla-indulto-para-jensen-huang-ante-escandalo-en-",
-    "tema": "huang"
-  },
-  {
-    "titulo": "Jeffrey Sonnenfeld de Yale: Nvidia, ¿campeona o detrimento para la industria de EE. UU.?",
-    "url": "https://tecno.ar/2026-11-25-jeffrey-sonnenfeld-de-yale-nvidia-campeona-o-detrimento-para",
-    "tema": "sonnenfeld"
   }
 ]
