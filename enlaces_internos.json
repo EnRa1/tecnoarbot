@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Donald trump no firmará el proyecto sobre restricciones a chips de IA pero permitirá su promulgación",
+    "url": "https://tecno.ar/2026-12-29-donald-trump-no-firmara-el-proyecto-sobre-restricciones-a-ch",
+    "tema": "trump"
+  },
+  {
+    "titulo": "Un ciberataque deja fuera de línea las plataformas de Springer Nature",
+    "url": "https://tecno.ar/2026-12-29-un-ciberataque-deja-fuera-de-linea-las-plataformas-de-spring",
+    "tema": "nature"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-29-",
+    "tema": "best"
+  },
+  {
+    "titulo": "El mercado global de energy avanza con fuerza hacia nuevas tecnologías de almacenamiento",
+    "url": "https://tecno.ar/2026-12-29-el-mercado-global-de-energy-avanza-con-fuerza-hacia-nuevas-t",
+    "tema": "energy"
+  },
+  {
+    "titulo": "Las propuestas más destacadas del Startup Battlefield 200 de TechCrunch",
+    "url": "https://tecno.ar/2026-12-29-las-propuestas-mas-destacadas-del-startup-battlefield-200-de",
+    "tema": "startup"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-29-",
+    "tema": "gift"
+  },
+  {
     "titulo": "Las propuestas más destacadas del Startup Battlefield 200 de TechCrunch",
     "url": "https://tecno.ar/2026-12-28-las-propuestas-mas-destacadas-del-startup-battlefield-200-de",
     "tema": "startup"
@@ -968,35 +998,5 @@
     "titulo": "Nvidia Detiene Envíos de Chips a Sudeste Asiático por Regulaciones de Exportación de EE. UU.",
     "url": "https://tecno.ar/2026-11-26-nvidia-detiene-envios-de-chips-a-sudeste-asiatico-por-regula",
     "tema": "nvidia"
-  },
-  {
-    "titulo": "La FCC Aprueba el Plan de SpaceX para Centros de Datos de IA en Órbita",
-    "url": "https://tecno.ar/2026-11-26-la-fcc-aprueba-el-plan-de-spacex-para-centros-de-datos-de-ia",
-    "tema": "data"
-  },
-  {
-    "titulo": "Nvidia bajo la Lupa: S&P Considera Recorte de Calificación por Riesgos de Gobernanza",
-    "url": "https://tecno.ar/2026-11-26-nvidia-bajo-la-lupa-sp-considera-recorte-de-calificacion-por",
-    "tema": "nvidia"
-  },
-  {
-    "titulo": "Nueva **York** Prohíbe Juguetes con Inteligencia Artificial para Niños",
-    "url": "https://tecno.ar/2026-11-25-nueva-york-prohibe-juguetes-con-inteligencia-artificial-para",
-    "tema": "york"
-  },
-  {
-    "titulo": "1Password Confirma Brecha de Seguridad Interna, Pero Tus Password Estarían Seguras",
-    "url": "https://tecno.ar/2026-11-25-1password-confirma-brecha-de-seguridad-interna-pero-tus-pass",
-    "tema": "password"
-  },
-  {
-    "titulo": "Anthropic Rechaza Acusaciones de Entregar el Control Humano a la IA",
-    "url": "https://tecno.ar/2026-11-25-anthropic-rechaza-acusaciones-de-entregar-el-control-humano-",
-    "tema": "anthropic"
-  },
-  {
-    "titulo": "El Tesla Cybertruck, Pese a su Futura Cancelación, Lidera el Mercado de Usados",
-    "url": "https://tecno.ar/2026-11-25-el-tesla-cybertruck-pese-a-su-futura-cancelacion-lidera-el-m",
-    "tema": "tesla"
   }
 ]
