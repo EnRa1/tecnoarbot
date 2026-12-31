@@ -1,29 +1,5 @@
 [
   {
-    "titulo": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "fecha": "2026-12-24T02:58:32.414896"
-  },
-  {
-    "titulo": "Tesla delivers its first Cybercab to a private customer",
-    "fecha": "2026-12-24T02:58:55.922753"
-  },
-  {
-    "titulo": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "fecha": "2026-12-24T02:59:26.183648"
-  },
-  {
-    "titulo": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "fecha": "2026-12-24T02:59:48.975158"
-  },
-  {
-    "titulo": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-    "fecha": "2026-12-24T03:00:11.721770"
-  },
-  {
-    "titulo": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-    "fecha": "2026-12-24T03:00:39.752393"
-  },
-  {
     "titulo": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
     "fecha": "2026-12-24T18:00:50.433671"
   },
@@ -210,5 +186,29 @@
   {
     "titulo": "Trump signs ban on prediction market gambling involving war and death",
     "fecha": "2026-12-30T18:52:05.108613"
+  },
+  {
+    "titulo": "Is Kalshi stacked against the little guy?",
+    "fecha": "2026-12-31T03:14:00.759175"
+  },
+  {
+    "titulo": "The EPA won’t pull the plug on its online archive just yet",
+    "fecha": "2026-12-31T03:14:20.580474"
+  },
+  {
+    "titulo": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "fecha": "2026-12-31T03:14:50.770206"
+  },
+  {
+    "titulo": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "fecha": "2026-12-31T03:15:13.527932"
+  },
+  {
+    "titulo": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+    "fecha": "2026-12-31T03:15:36.621616"
+  },
+  {
+    "titulo": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "fecha": "2026-12-31T03:15:59.392177"
   }
 ]

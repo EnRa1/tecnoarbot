@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "El futuro de las empresas neocloud que dependen de nvidia se encamina hacia un escenario complejo",
+    "url": "https://tecno.ar/2026-12-31-el-futuro-de-las-empresas-neocloud-que-dependen-de-nvidia-se",
+    "tema": "nvidia"
+  },
+  {
+    "titulo": "SwitchBot presenta su nuevo frame con pantalla E Ink y funciones de inteligencia artificial",
+    "url": "https://tecno.ar/2026-12-31-switchbot-presenta-su-nuevo-frame-con-pantalla-e-ink-y-funci",
+    "tema": "frame"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2026-12-31-",
+    "tema": "gemini"
+  },
+  {
+    "titulo": "Snapchat alcanza un millonario acuerdo judicial por la seguridad de menores",
+    "url": "https://tecno.ar/2026-12-31-snapchat-alcanza-un-millonario-acuerdo-judicial-por-la-segur",
+    "tema": "snapchat"
+  },
+  {
+    "titulo": "La Agencia de Protección Ambiental frena el cierre de su histórico archive digital",
+    "url": "https://tecno.ar/2026-12-31-la-agencia-de-proteccion-ambiental-frena-el-cierre-de-su-his",
+    "tema": "archive"
+  },
+  {
+    "titulo": "Investigación pone bajo la lupa a la plataforma de pronósticos kalshi",
+    "url": "https://tecno.ar/2026-12-31-investigacion-pone-bajo-la-lupa-a-la-plataforma-de-pronostic",
+    "tema": "kalshi"
+  },
+  {
     "titulo": "El gobierno de Estados Unidos promulga una ley para limitar los contratos de apuestas sobre muertes en plataformas de prediction",
     "url": "https://tecno.ar/2026-12-30-el-gobierno-de-estados-unidos-promulga-una-ley-para-limitar-",
     "tema": "prediction"
@@ -968,35 +998,5 @@
     "titulo": "Anthropic lanza la aplicación oficial de Claude para Apple Watch",
     "url": "https://tecno.ar/2026-12-02-anthropic-lanza-la-aplicacion-oficial-de-claude-para-apple-w",
     "tema": "claude"
-  },
-  {
-    "titulo": "",
-    "url": "https://tecno.ar/2026-12-02-",
-    "tema": "huang"
-  },
-  {
-    "titulo": "",
-    "url": "https://tecno.ar/2026-12-02-",
-    "tema": "planet"
-  },
-  {
-    "titulo": "Automattic Anuncia Nuevos Despidos en Medio de Profunda Reestructuración Interna",
-    "url": "https://tecno.ar/2026-12-01-automattic-anuncia-nuevos-despidos-en-medio-de-profunda-rees",
-    "tema": "automattic"
-  },
-  {
-    "titulo": "Un Nuevo Model de OpenAI Resuelve un Misterio Histórico en Minutos",
-    "url": "https://tecno.ar/2026-12-01-un-nuevo-model-de-openai-resuelve-un-misterio-historico-en-m",
-    "tema": "model"
-  },
-  {
-    "titulo": "Nvidia: El Board Considera Cambios Radicales Tras la Crisis de Jensen Huang",
-    "url": "https://tecno.ar/2026-12-01-nvidia-el-board-considera-cambios-radicales-tras-la-crisis-d",
-    "tema": "board"
-  },
-  {
-    "titulo": "OpenAI Propone Límites para el Avance de la Superinteligencia Artificial",
-    "url": "https://tecno.ar/2026-12-01-openai-propone-limites-para-el-avance-de-la-superinteligenci",
-    "tema": "openai"
   }
 ]
