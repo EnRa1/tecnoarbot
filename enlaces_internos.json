@@ -1,5 +1,25 @@
 [
   {
+    "titulo": "Mercedes-AMG GT 55: un vehículo eléctrico que suena like un V8 tradicional",
+    "url": "https://tecno.ar/2027-01-01-mercedes-amg-gt-55-un-vehiculo-electrico-que-suena-like-un-v",
+    "tema": "like"
+  },
+  {
+    "titulo": "",
+    "url": "https://tecno.ar/2027-01-01-",
+    "tema": "california"
+  },
+  {
+    "titulo": "Cómo los sistemas de inteligencia artificial están transformando la investigación en math",
+    "url": "https://tecno.ar/2027-01-01-como-los-sistemas-de-inteligencia-artificial-estan-transform",
+    "tema": "math"
+  },
+  {
+    "titulo": "El gobierno adquiere una participación en una startup de inteligencia artificial de tráfico aéreo",
+    "url": "https://tecno.ar/2027-01-01-el-gobierno-adquiere-una-participacion-en-una-startup-de-int",
+    "tema": "government"
+  },
+  {
     "titulo": "El auge de la inteligencia artificial genera el biggest desafío energético para las redes eléctricas de Estados Unidos",
     "url": "https://tecno.ar/2026-12-31-el-auge-de-la-inteligencia-artificial-genera-el-biggest-desa",
     "tema": "biggest"
@@ -978,25 +998,5 @@
     "titulo": "Vilnius inaugura un nuevo campus tecnológico en una former fábrica de textiles",
     "url": "https://tecno.ar/2026-12-04-vilnius-inaugura-un-nuevo-campus-tecnologico-en-una-former-f",
     "tema": "former"
-  },
-  {
-    "titulo": "Una startup de automatización compra un estudio de inmigración y redefine el sector legal",
-    "url": "https://tecno.ar/2026-12-03-una-startup-de-automatizacion-compra-un-estudio-de-inmigraci",
-    "tema": "legal"
-  },
-  {
-    "titulo": "SpaceX y openai llegan a un acuerdo y mantienen el acceso a los modelos de IA",
-    "url": "https://tecno.ar/2026-12-03-spacex-y-openai-llegan-a-un-acuerdo-y-mantienen-el-acceso-a-",
-    "tema": "openai"
-  },
-  {
-    "titulo": "Tiger Global negocia una nueva inversión en la fintech BharatPe con una fuerte reducción de su valoración",
-    "url": "https://tecno.ar/2026-12-03-tiger-global-negocia-una-nueva-inversion-en-la-fintech-bhara",
-    "tema": "tiger"
-  },
-  {
-    "titulo": "Una startup desarrolla una tecnología láser para reducir drásticamente los costos en la perforación geothermal",
-    "url": "https://tecno.ar/2026-12-03-una-startup-desarrolla-una-tecnologia-laser-para-reducir-dra",
-    "tema": "geothermal"
   }
 ]
